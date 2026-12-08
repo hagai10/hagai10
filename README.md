@@ -6,12 +6,12 @@ Since November 2026 I design business systems for small businesses and lead thei
 
 ## Current work
 
-**Repair-ticket system for a metalwork shop**
+### Repair-ticket system for a metalwork shop
 The staff use it every day on their phones and PCs. It runs on Firebase with Google sign-in, and every business rule is checked on the server. Cloud Functions send push notifications, back up each month to Excel and clean up unused photos. I maintain it under a service agreement. The code is private, so here is how it works:
 
 ![Repair tickets system architecture](Repair-Tickets-Architecture.png)
 
-**Customer messaging tool**
+### Customer messaging tool
 Sends personalised updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
 
 ![Customer messaging tool architecture](Messaging-Bot-Architecture.png)
