@@ -1,0 +1,26 @@
+# Hi, I'm Hagai
+
+I have a B.Sc. in Computer Science (GPA 90) and I'm looking for a first job in AI automation and implementation.
+
+Since November 2026 I design business systems for small businesses and lead their development with Claude Code. I gather the requirements with the client, test every release and hand the system over.
+
+## Current work
+
+**Repair-ticket system for a metalwork shop**
+The staff use it every day on their phones and PCs. It runs on Firebase with Google sign-in, and every business rule is checked on the server. Cloud Functions send push notifications, back up each month to Excel and clean up unused photos. I maintain it under a service agreement. The code is private, so here is how it works:
+
+![Repair tickets system architecture](Repair-Tickets-Architecture.png)
+
+**Customer messaging tool**
+Sends personalised updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
+
+![Customer messaging tool architecture](Messaging-Bot-Architecture.png)
+
+## Earlier work
+
+- [league-management-server](https://github.com/hagai10/league-management-server): the backend of my final-year project, a football betting web app. Java, Spring Boot, Hibernate, MySQL.
+- [java-practice](https://github.com/hagai10/java-practice): LeetCode problems and other Java exercises.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/hagai-haimi)
