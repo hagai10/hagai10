@@ -11,6 +11,11 @@ The staff use it every day on their phones and PCs. It runs on Firebase with Goo
 
 ![Repair tickets system architecture](Repair-Tickets-Architecture.png)
 
+### Shared shopping list app
+In daily use by my household, and built for many households. Each household has its own members and data, and new people join with an invite code. The data is separated by household in the database itself, so one household can't see another's list. Changes show up live on the other phones, and the app also works offline.
+
+![Shopping list architecture](Shopping-List-Architecture.png)
+
 ### Customer messaging tool
 Sends personalised updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
 
