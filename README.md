@@ -2,7 +2,7 @@
 
 I have a B.Sc. in Computer Science (GPA 90) and I'm looking for a first job in AI automation and implementation.
 
-Since November 2026 I design business systems for small businesses and lead their development with Claude Code. I gather the requirements with the client, test every release and hand the system over.
+Since November 2026 I design systems for small businesses and lead their development with Claude Code. I gather the requirements with the client, test every release and hand the system over.
 
 ## Current work
 
@@ -17,7 +17,7 @@ In daily use by my household, and built for many households. Each household has 
 ![Shopping list architecture](Shopping-List-Architecture.png)
 
 ### Customer messaging tool
-Sends personalised updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
+Sends personalized updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
 
 ![Customer messaging tool architecture](Messaging-Bot-Architecture.png)
 
