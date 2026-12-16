@@ -2,17 +2,17 @@
 
 I have a B.Sc. in Computer Science (GPA 90) and I'm looking for a first job in AI automation and implementation.
 
-Since November 2026 I design systems for small businesses and lead their development with Claude Code. I gather the requirements with the client, test every release and hand the system over.
+Since November 2026 I have been designing systems for small businesses and leading their development with Claude Code. I gather the requirements with the client, test every release and hand the system over.
 
 ## Current work
 
 ### Repair-ticket system for Udi Handasa
-Udi Handasa is a heavy equipment repair company, and its staff use the system every day on their phones and PCs. It runs on Firebase with Google sign-in, and every business rule is checked on the server. Cloud Functions send push notifications, back up each month to Excel and clean up unused photos. I maintain it under a service agreement. The code is private, so here is how it works:
+Udi Handasa is a heavy-equipment repair company, and its staff use the system every day on their phones and PCs. It runs on Firebase with Google sign-in, and every business rule is checked on the server. Cloud Functions send push notifications, back up each month to Excel and clean up unused photos. I maintain it under a service agreement. The code is private, so here is how it works:
 
 ![Repair tickets system architecture](Repair-Tickets-Architecture.png)
 
 ### Shared shopping list app
-In daily use by my household, and built for many households. Each household has its own members and data, and new people join with an invite code. The data is separated by household in the database itself, so one household can't see another's list. Changes show up live on the other phones, and the app also works offline.
+In daily use by my household, and built for many households. Each household has its own members and data, and new people join with an invite code. The data is separated by household in the database itself, so one household can't see another's list. Changes show up live on the other phones, and the app also works offline. As the owner, I have an admin page that shows only numbers per household, never the lists, and lets me block a household that abuses the app.
 
 ![Shopping list architecture](Shopping-List-Architecture.png)
 
@@ -20,6 +20,10 @@ In daily use by my household, and built for many households. Each household has 
 Sends personalized updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
 
 ![Customer messaging tool architecture](Messaging-Bot-Architecture.png)
+
+## How I maintain my projects
+
+Every month a scheduled Claude Code task checks each project. It looks at dependency alerts, runs the automated tests and reviews the code changes for security issues with a Claude Code skill I designed for my own apps.
 
 ## Earlier work
 
