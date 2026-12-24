@@ -11,10 +11,10 @@ Udi Handasa is a heavy-equipment repair company, and its staff use the system ev
 
 ![Repair tickets system architecture](Repair-Tickets-Architecture.png)
 
-### Shared shopping list app
-In daily use by my household, and built for many households. Each household has its own members and data, and new people join with an invite code. The data is separated by household in the database itself, so one household can't see another's list. Changes show up live on the other phones, and the app also works offline. As the owner, I have an admin page that shows only numbers per household, never the lists, and lets me block a household that abuses the app.
+### Family hub app
+In daily use by my household, and made for many households. It has shopping lists, recipes, menus, family events, and a monthly budget. Each household has its own members and data, and new people join with an invite code. The database keeps the households separate, so one household can't see another's data. Changes show up live on the other phones, and the lists also work offline. As the owner, I have an admin page that shows only numbers per household, never their content, and lets me block a household that abuses the app. I designed it and led development with Claude Code.
 
-![Shopping list architecture](Shopping-List-Architecture.png)
+![Family hub app architecture](Family-Hub-Architecture.png)
 
 ### Customer messaging tool
 Sends personalized updates to a business's customers by email or WhatsApp, from a Google Sheet or an Excel file. It runs on Google Apps Script. Finished and tested, not yet handed over to a client.
